@@ -15,17 +15,17 @@
 
 <text x="28" y="40" class="t">🧬 LANGUAGES ACROSS MY REPOS</text>
 <clipPath id="r"><rect x="28" y="54" width="764" height="12" rx="6"/></clipPath><g clip-path="url(#r)">
-<rect x="28.0" y="54" width="297.4" height="12" fill="#f1e05a"/>
-<rect x="325.4" y="54" width="159.4" height="12" fill="#dea584"/>
-<rect x="484.8" y="54" width="122.1" height="12" fill="#3572A5"/>
-<rect x="606.9" y="54" width="97.1" height="12" fill="#3178c6"/>
-<rect x="704.0" y="54" width="47.2" height="12" fill="#e34c26"/>
-<rect x="751.1" y="54" width="22.4" height="12" fill="#663399"/>
+<rect x="28.0" y="54" width="297.5" height="12" fill="#f1e05a"/>
+<rect x="325.5" y="54" width="159.3" height="12" fill="#dea584"/>
+<rect x="484.8" y="54" width="121.9" height="12" fill="#3572A5"/>
+<rect x="606.8" y="54" width="97.0" height="12" fill="#3178c6"/>
+<rect x="703.8" y="54" width="47.4" height="12" fill="#e34c26"/>
+<rect x="751.1" y="54" width="22.3" height="12" fill="#663399"/>
 <rect x="773.5" y="54" width="18.1" height="12" fill="#89e051"/>
 <rect x="791.6" y="54" width="0.4" height="12" fill="#8b5cf6"/>
 </g>
 <g class="f" style="animation-delay:0.00s"><circle cx="34" cy="88" r="6" fill="#f1e05a"/><text x="48" y="92" class="s">JavaScript  <tspan fill="#64748b">38.9%</tspan></text></g>
-<g class="f" style="animation-delay:0.08s"><circle cx="434" cy="88" r="6" fill="#dea584"/><text x="448" y="92" class="s">Rust  <tspan fill="#64748b">20.9%</tspan></text></g>
+<g class="f" style="animation-delay:0.08s"><circle cx="434" cy="88" r="6" fill="#dea584"/><text x="448" y="92" class="s">Rust  <tspan fill="#64748b">20.8%</tspan></text></g>
 <g class="f" style="animation-delay:0.16s"><circle cx="34" cy="116" r="6" fill="#3572A5"/><text x="48" y="120" class="s">Python  <tspan fill="#64748b">16.0%</tspan></text></g>
 <g class="f" style="animation-delay:0.24s"><circle cx="434" cy="116" r="6" fill="#3178c6"/><text x="448" y="120" class="s">TypeScript  <tspan fill="#64748b">12.7%</tspan></text></g>
 <g class="f" style="animation-delay:0.32s"><circle cx="34" cy="144" r="6" fill="#e34c26"/><text x="48" y="148" class="s">HTML  <tspan fill="#64748b">6.2%</tspan></text></g>
