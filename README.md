@@ -83,21 +83,7 @@ A Rust harness that makes autonomous coding agents trustworthy: test-integrity g
 </td>
 <td width="50%" valign="top">
 
-### 🥈 [Taraazu: OIML R-76 Report Engine](https://github.com/Ankush-Jha/tulasetu)
-**Smart India Hackathon 2026 · Dept. of Consumer Affairs (SIH26035)**
-
-Deterministic engine that computes legal type-evaluation reports for weighing instruments. The 62-page form is just a rendering. Golden-tested against the standards' own worked examples.
-
-`TypeScript` `Vitest` `React` `Rule Packs`
-
-<sub>🕒 updated 2026-11-06</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🥉 [Analyst: Local Text-to-SQL Agent](https://github.com/Ankush-Jha/manipal-text2sql-agent)
+### 🥈 [Analyst: Local Text-to-SQL Agent](https://github.com/Ankush-Jha/manipal-text2sql-agent)
 **The text-to-SQL agent that shows its work, and knows when to say no.**
 
 100% offline, open-weight (≤8B) agent for messy real-world databases. Understand → Generate → Verify pipeline with candidate voting, calibrated confidence and refusals.
@@ -112,9 +98,11 @@ Deterministic engine that computes legal type-evaluation reports for weighing in
 <sub>🕒 updated 2026-11-06</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🏅 [NavHer: Women&#x27;s Safety &amp; Hygiene](https://github.com/Ankush-Jha/navher)
+### 🥉 [NavHer: Women&#x27;s Safety &amp; Hygiene](https://github.com/Ankush-Jha/navher)
 **🏆 National Hackathon Winner · Best Social Impact &amp; User-Focused Solution**
 
 SOS requests for emergency pads from nearby people, nearest hospitals & cleanest washrooms with live community updates, and cycle tracking.
@@ -124,6 +112,18 @@ SOS requests for emergency pads from nearby people, nearest hospitals & cleanest
 `Flutter` `JavaScript` `Firebase`
 
 <sub>🍴 1 · 🕒 updated 2026-11-06</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏅 [Taraazu: OIML R-76 Report Engine](https://github.com/Ankush-Jha/tulasetu)
+**Smart India Hackathon 2026 · Dept. of Consumer Affairs (SIH26035)**
+
+Deterministic engine that computes legal type-evaluation reports for weighing instruments. The 62-page form is just a rendering. Golden-tested against the standards' own worked examples.
+
+`TypeScript` `Vitest` `React` `Rule Packs`
+
+<sub>🕒 updated 2026-11-06</sub>
 
 </td>
 </tr>
@@ -144,6 +144,20 @@ AI item recognition, a ReCoins economy and QR recycling drop-offs, plus a [worke
 </td>
 <td width="50%" valign="top">
 
+### 🏅 [Viva: AI Interview Coach](https://github.com/Ankush-Jha/ai-interview)
+**Upload your notes, get grilled by an AI interviewer.**
+
+Socratic / Examiner / Friendly personas, adaptive difficulty, voice I/O and a neobrutalist UI.
+
+`JavaScript` `LLMs` `Voice AI`
+
+<sub>🍴 1 · 🕒 updated 2026-11-06</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🏅 [Newton School for VS Code](https://github.com/Ankush-Jha/hackathon-newton)
 **AI companion inside GitHub Copilot.**
 
@@ -154,8 +168,6 @@ VS Code extension with a zero-config **MCP server**. Ask Copilot about your cour
 <sub>🕒 updated 2026-11-06</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🏅 [Studio](https://github.com/Ankush-Jha/studio)
@@ -164,18 +176,6 @@ VS Code extension with a zero-config **MCP server**. Ask Copilot about your cour
 `JavaScript`
 
 <sub>🕒 updated 2026-11-26</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏅 [Viva: AI Interview Coach](https://github.com/Ankush-Jha/ai-interview)
-**Upload your notes, get grilled by an AI interviewer.**
-
-Socratic / Examiner / Friendly personas, adaptive difficulty, voice I/O and a neobrutalist UI.
-
-`JavaScript` `LLMs` `Voice AI`
-
-<sub>🍴 1 · 🕒 updated 2026-11-06</sub>
 
 </td>
 </tr>
@@ -294,7 +294,7 @@ I'm always up for ambitious problems.
 <a href="https://ankushjha.vercel.app"><img src="https://img.shields.io/badge/See%20my%20work-00D4FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 
 <!-- AUTO:UPDATED:START -->
-<sub>🤖 This profile updates itself. Last refreshed 10 Dec 2026, 22:42 UTC.</sub>
+<sub>🤖 This profile updates itself. Last refreshed 11 Dec 2026, 15:04 UTC.</sub>
 <!-- AUTO:UPDATED:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
