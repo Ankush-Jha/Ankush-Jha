@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Ankush Jha: Head of AI Products & Engineering" width="100%"/>
+<!-- <img src="./assets/banner.svg" alt="Ankush Jha: Head of AI Products & Engineering" width="100%"/> -->
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=720&lines=I+build+AI+that+does+real+work+for+businesses.;AI+Agents+%E2%80%A2+Voice+%E2%80%A2+Chat+%E2%80%A2+Video;Business+Automation+at+Scale;Websites+%E2%80%A2+Apps+%E2%80%A2+SaaS+%E2%80%A2+Trading+Bots;8x+National+Hackathon+Winner" alt="Typing SVG" /></a>
 
